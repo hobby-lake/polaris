@@ -1,0 +1,11 @@
+node_modules/
+b-debug/
+.testlib/
+.vscode/
+config/
+data/
+
+*.env
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
